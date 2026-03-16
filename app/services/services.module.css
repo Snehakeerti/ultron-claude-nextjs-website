@@ -1,0 +1,142 @@
+.catBlock {
+  margin-bottom: 4rem;
+  padding-bottom: 4rem;
+  border-bottom: 1px solid var(--grey-2);
+}
+.catBlock:last-child { border-bottom: none; margin-bottom: 0; }
+
+.catHeader {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+.catIcon { font-size: 2.5rem; }
+.catTitle {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.serviceGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5px;
+  background: var(--grey-2);
+}
+
+.serviceCard {
+  background: var(--dark-2);
+  padding: 1.75rem;
+  position: relative;
+  overflow: hidden;
+  transition: background 0.3s ease;
+}
+.serviceCard:hover { background: var(--dark-3); }
+.serviceCard:hover .cardGlow { opacity: 1; }
+
+.cardTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+}
+.cardName {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--white);
+  flex: 1;
+}
+.cardMeta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.25rem;
+  flex-shrink: 0;
+}
+.cardPrice {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--blue-glow);
+  font-weight: 500;
+}
+.cardTime {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--grey-4);
+}
+.cardDesc { color: var(--grey-5); font-size: 0.86rem; line-height: 1.65; }
+.cardGlow {
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--blue), transparent);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+/* PROCESS */
+.processSec {}
+.sectionHead { margin-bottom: 3.5rem; }
+.processGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5px;
+  background: var(--grey-2);
+}
+.processCard {
+  background: var(--dark-2);
+  padding: 2.25rem 2rem;
+  position: relative;
+  overflow: hidden;
+  transition: background 0.3s ease;
+}
+.processCard:hover { background: var(--dark-3); }
+.processStep {
+  font-family: var(--font-display);
+  font-size: 4rem;
+  font-weight: 700;
+  color: rgba(0, 80, 200, 0.2);
+  line-height: 1;
+  margin-bottom: 1.25rem;
+  letter-spacing: 0.05em;
+}
+.processTitle {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--white);
+  margin-bottom: 0.6rem;
+  letter-spacing: 0.03em;
+}
+.processDesc { color: var(--grey-5); font-size: 0.87rem; line-height: 1.65; }
+
+/* CTA STRIP */
+.ctaStrip {
+  background: var(--dark-2);
+  border-top: 1px solid var(--grey-2);
+  border-bottom: 1px solid var(--grey-2);
+  padding: 2rem 0;
+}
+.ctaStrip .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+.ctaStrip p {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  color: var(--grey-6);
+}
+
+@media (max-width: 768px) {
+  .processGrid { grid-template-columns: 1fr; }
+  .serviceGrid { grid-template-columns: 1fr; }
+  .ctaStrip .container { justify-content: center; text-align: center; }
+}

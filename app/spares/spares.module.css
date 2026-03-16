@@ -1,0 +1,180 @@
+.catSec { background: var(--dark-2); border-bottom: 1px solid var(--grey-2); }
+.catGrid {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  gap: 1.5px;
+  background: var(--grey-2);
+}
+.catCard {
+  background: var(--dark);
+  padding: 1.5rem 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  text-align: center;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+.catCard:hover { background: var(--dark-3); }
+.catIcon { font-size: 1.8rem; }
+.catName { font-family: var(--font-display); font-size: 0.82rem; font-weight: 600; color: var(--white); }
+.catCount { font-family: var(--font-mono); font-size: 0.68rem; color: var(--blue-glow); }
+
+/* Featured */
+.featuredSec {}
+.sectionHead { margin-bottom: 3rem; }
+.partsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5px;
+  background: var(--grey-2);
+}
+.partCard {
+  background: var(--dark-2);
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+.partCard:hover { background: var(--dark-3); }
+.partBadge {
+  position: absolute;
+  top: 0; right: 0;
+  background: var(--blue);
+  color: #fff;
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  padding: 0.25rem 0.6rem;
+  text-transform: uppercase;
+}
+.partIconArea {
+  background: var(--dark);
+  border-bottom: 1px solid var(--grey-2);
+  padding: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.partIcon { font-size: 3rem; }
+.partInfo { padding: 1.25rem; }
+.partStock {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: #4caf50;
+  margin-bottom: 0.5rem;
+  letter-spacing: 0.05em;
+}
+.partStockLow { color: #ff9800; }
+.partName {
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--white);
+  margin-bottom: 0.5rem;
+}
+.partMeta {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+  flex-wrap: wrap;
+}
+.partBrand {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--grey-5);
+}
+.partCapacity {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--grey-4);
+}
+.partType {
+  display: inline-block;
+  padding: 0.15rem 0.5rem;
+  background: var(--grey-1);
+  border: 1px solid var(--grey-2);
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  color: var(--grey-5);
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+.partBottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.partPrice {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--blue-glow);
+}
+.partBtn {
+  padding: 0.4rem 0.85rem;
+  background: var(--blue);
+  color: #fff;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  transition: all 0.3s ease;
+}
+.partBtn:hover { background: var(--blue-bright); box-shadow: 0 0 15px rgba(0,128,255,0.4); }
+
+/* Brands */
+.brandsSec { border-top: 1px solid var(--grey-2); }
+.brandsGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+.brandCard {
+  padding: 0.6rem 1.25rem;
+  background: var(--dark-2);
+  border: 1px solid var(--grey-2);
+  font-family: var(--font-display);
+  font-size: 0.88rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--grey-6);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+.brandCard:hover {
+  border-color: var(--blue-dim);
+  color: var(--blue-glow);
+  background: rgba(0,80,200,0.05);
+}
+
+/* Info Banner */
+.infoBanner { background: var(--dark-2); border-top: 1px solid var(--grey-2); }
+.infoGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+}
+.infoCard { display: flex; align-items: flex-start; gap: 1rem; }
+.infoIcon { font-size: 1.75rem; flex-shrink: 0; }
+.infoTitle {
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--white);
+  margin-bottom: 0.35rem;
+}
+.infoDesc { color: var(--grey-5); font-size: 0.82rem; line-height: 1.5; }
+
+@media (max-width: 1200px) {
+  .catGrid { grid-template-columns: repeat(4, 1fr); }
+  .partsGrid { grid-template-columns: repeat(2, 1fr); }
+  .infoGrid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 640px) {
+  .catGrid { grid-template-columns: repeat(2, 1fr); }
+  .partsGrid { grid-template-columns: 1fr; }
+  .infoGrid { grid-template-columns: 1fr; }
+}
